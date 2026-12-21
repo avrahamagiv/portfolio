@@ -72,7 +72,28 @@ p.lead{font-size:clamp(17px,2vw,21px);max-width:640px}
 .btn{display:inline-block;margin-top:30px;background:var(--lime);color:#0b0b0b;font-weight:800;padding:16px 34px;border-radius:999px;text-decoration:none;font-size:17px}
 .mail{display:block;margin-top:22px;color:var(--paper);opacity:.85;text-decoration:none;font-size:18px}
 footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-size:13px;border-top:1px solid #222;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:820px){.hero{grid-template-columns:1fr}.portrait{max-width:420px}}
+.sticky-cta{display:none}
+/* ===== MOBILE: swipe carousels, compact, sticky CTA (desktop untouched) ===== */
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:44px}
+  .portrait{max-width:420px}
+  section{padding:54px 20px}
+  h2{margin-bottom:18px}
+  .numbers,.caps,.blocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .numbers::-webkit-scrollbar,.caps::-webkit-scrollbar,.blocks::-webkit-scrollbar{display:none}
+  .numbers{background:none;border:none;margin-top:26px}
+  .num{flex:0 0 72%;scroll-snap-align:start;border:1px solid #2c2c2c;border-radius:14px}
+  .caps{margin-top:26px}
+  .cap{flex:0 0 76%;scroll-snap-align:start;background:#fffdf8;border:1px solid #ddd2bf;border-radius:14px;padding:18px;border-top:3px solid var(--gold)}
+  .blocks{margin-top:20px}
+  .block{flex:0 0 80%;scroll-snap-align:start;border-radius:14px}
+  .block p{font-size:14.5px}
+  .case{padding:38px 0}
+  .visual{padding:22px}
+  .tl-row{grid-template-columns:96px 1fr;gap:12px;padding:13px 0;font-size:14.5px}
+  .sticky-cta{display:block;position:fixed;bottom:14px;inset-inline:16px;z-index:60;background:var(--lime);color:#0b0b0b;text-align:center;font-weight:900;padding:15px;border-radius:999px;text-decoration:none;font-size:16px;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+  body{padding-bottom:74px}
+}
 </style>
 </head>
 <body>
@@ -223,5 +244,6 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
   <span>נבנה באהבה, מתעדכן תמיד</span>
 </footer>
 
+<a class="sticky-cta" href="mailto:aviag26@gmail.com">דברו איתי</a>
 </body>
 </html>
