@@ -21,8 +21,9 @@ h1,h2{line-height:1.02;font-weight:900}
 h2{font-size:clamp(34px,5.4vw,64px);margin-bottom:26px}
 p.lead{font-size:clamp(17px,2vw,21px);max-width:640px}
 /* HERO */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:url('avi-cover-final.jpg') center 26%/cover no-repeat var(--black);padding-top:60px}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to left,rgba(5,5,5,.38),transparent 55%)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:url('avi-cover-final.jpg') center 48%/cover no-repeat var(--black);padding-top:60px}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to left,rgba(5,5,5,.45),transparent 60%)}
+.hero .tag{text-shadow:0 1px 14px rgba(0,0,0,.75)}
 .hero-inner{position:relative;z-index:2;max-width:600px;margin-left:auto}
 .hero h1{font-size:clamp(56px,10vw,132px);letter-spacing:-1px}
 .hero .role{font-size:clamp(15px,2.4vw,24px);letter-spacing:5px;color:var(--lime);margin:18px 0 26px;font-weight:700}
@@ -83,7 +84,7 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
 .sticky-cta{display:none}
 /* ===== MOBILE: swipe carousels, compact, sticky CTA (desktop untouched) ===== */
 @media(max-width:820px){
-  .hero{min-height:92svh;padding-top:44px;align-items:flex-end;background-position:32% 18%}
+  .hero{min-height:92svh;padding-top:44px;align-items:flex-end;background-position:18% 30%}
   .hero::after{background:linear-gradient(to top,rgba(5,5,5,.72),transparent 60%)}
   .hero-inner{margin-left:0;max-width:100%;padding-bottom:26px}
   section{padding:54px 20px}
