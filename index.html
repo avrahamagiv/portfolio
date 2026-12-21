@@ -87,10 +87,12 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
 /* ===== MOBILE: swipe carousels, compact, sticky CTA (desktop untouched) ===== */
 @media(max-width:820px){
   .hero{min-height:92svh;padding-top:44px;align-items:flex-end}
-  .hero::before{filter:none;transform:none;background-position:20% center}
+  .hero::before{filter:none;transform:none;background-position:20% 22%}
   .hero-img{display:none}
-  .hero::after{background:linear-gradient(to top,rgba(5,5,5,.78),transparent 62%)}
-  .hero-inner{margin-left:0;max-width:100%;padding-bottom:26px}
+  .hero::after{background:linear-gradient(to top,rgba(5,5,5,.9),rgba(5,5,5,.38) 55%,transparent 80%)}
+  .hero-inner{margin-left:0;max-width:100%;padding-bottom:30px}
+  .hero h1{font-size:47px}
+  .hero .role{margin:12px 0 16px}
   section{padding:54px 20px}
   h2{margin-bottom:18px}
   .numbers,.caps,.blocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
