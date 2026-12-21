@@ -90,7 +90,8 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
   .hero::before{position:relative;inset:auto;width:100%;height:57svh;flex:none;filter:none;transform:none;background-position:22% 30%;background-size:cover}
   .hero-img{display:none}
   .hero::after{display:none}
-  .hero-inner{margin:0;max-width:100%;padding:26px 20px 38px;background:#070605}
+  .hero-inner{margin:0;max-width:100%;padding:26px 20px 38px;background:transparent;position:relative;overflow:hidden;z-index:0}
+  .hero-inner::before{content:'';position:absolute;inset:0;background:url('avi-cover-final.jpg') center 72%/cover no-repeat;filter:blur(16px) brightness(.5);transform:scale(1.08);z-index:-1}
   .hero h1{font-size:52px}
   .hero .role{margin:12px 0 16px}
   section{padding:54px 20px}
