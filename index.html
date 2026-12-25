@@ -32,7 +32,10 @@ p.lead{font-size:clamp(17px,2vw,21px);max-width:640px}
 .hero::after{content:'';position:absolute;inset:0;z-index:2;background:linear-gradient(to left,rgba(5,5,5,.22),transparent 50%)}
 .hero .tag{text-shadow:0 1px 14px rgba(0,0,0,.75)}
 .hero-inner{position:relative;z-index:3;max-width:600px;margin-left:auto}
-.hero h1{font-size:clamp(56px,10vw,132px);letter-spacing:-1px}
+.hero h1{font-size:clamp(44px,7.4vw,98px);letter-spacing:-1px;white-space:nowrap}
+section.work{padding-top:40px}
+.work h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:10px}
+.case h3.small{font-size:clamp(24px,3.1vw,38px)}
 .hero .role{font-size:clamp(15px,2.4vw,24px);letter-spacing:5px;color:var(--lime);margin:18px 0 26px;font-weight:700}
 .hero .tag{font-size:clamp(16px,2vw,20px);color:var(--paper);opacity:.85;max-width:480px}
 .hero .tag .tag-en{display:block;margin-top:8px;color:var(--gold)}
@@ -115,7 +118,7 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
   .hero::after{display:none}
   .hero-inner{margin:0;max-width:100%;padding:26px 20px 38px;background:transparent;position:relative;overflow:hidden;z-index:0}
   .hero-inner::before{content:'';position:absolute;inset:0;background:url('avi-cover-final.jpg') center 72%/cover no-repeat;filter:blur(16px) brightness(.5);transform:scale(1.08);z-index:-1}
-  .hero h1{font-size:52px}
+  .hero h1{font-size:42px}
   .hero .role{margin:12px 0 16px}
   section{padding:54px 20px}
   h2{margin-bottom:18px}
@@ -144,14 +147,14 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
   <img class="hero-img" src="avi-cover-final.jpg" alt="אבי עגיב — פורטרט">
   <div class="hero-inner">
     <div class="kicker">Portfolio 2026</div>
-    <h1 class="ltr">AVI<br>AGIV</h1>
+    <h1 class="ltr">AVI AGIV</h1>
     <div class="role ltr">HEAD OF SOCIAL &amp; CREATIVE</div>
     <p class="tag">לא מראה מה העליתי. מראה מה חשבתי.<span class="tag-en ltr">Don’t show what you posted. Show what you thought.</span></p>
   </div>
 </section>
 
 <!-- SELECTED WORK -->
-<section>
+<section class="work">
   <div class="kicker">Selected Work · פרויקטים נבחרים</div>
   <h2>איך אני חושב, לא רק מה יצא</h2>
   <p class="lead" style="opacity:.85">כל פרויקט נפתח במה שכולם רואים — ובלחיצה אחת נחשף מה שאני ראיתי.</p>
@@ -188,7 +191,7 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
 
   <article class="case">
     <div class="no ltr">PROJECT 02</div>
-    <h3>16:59 <span class="sub ltr">AI MICRO-DRAMA</span></h3>
+    <h3 class="small">16:59 <span class="sub ltr">AI MICRO-DRAMA</span></h3>
     <video class="case-video" src="1659-shot-c.mp4" controls preload="metadata" playsinline></video>
     <p class="video-cap">מתוך הפתיחה של פרק 1 — השוט הנעול והמאושר של הסדרה</p>
     <p class="sees"><b>מה שכולם רואים</b>עוד סרטון AI שרץ בפיד. דמויות ממוחשבות, דיאלוג קצר, קליפ וחצי.</p>
