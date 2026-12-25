@@ -35,7 +35,24 @@ p.lead{font-size:clamp(17px,2vw,21px);max-width:640px}
 .hero h1{font-size:clamp(56px,10vw,132px);letter-spacing:-1px}
 .hero .role{font-size:clamp(15px,2.4vw,24px);letter-spacing:5px;color:var(--lime);margin:18px 0 26px;font-weight:700}
 .hero .tag{font-size:clamp(16px,2vw,20px);color:var(--paper);opacity:.85;max-width:480px}
-.hero .tag em{color:var(--gold);font-style:normal}
+.hero .tag .tag-en{display:block;margin-top:8px;color:var(--gold)}
+/* BIG STATEMENT + BEFORE/AFTER + REVEAL */
+.bigline{font-size:clamp(36px,6.2vw,80px);font-weight:900;line-height:1.1;margin:28px 0 4px}
+.bigline .lime{color:var(--lime)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+.ba-panel{border:1px solid #26241f;padding:24px;background:#101010}
+.ba-panel.after{border-color:var(--gold);background:#15120d}
+.ba-panel h4{letter-spacing:2px;font-size:13px;margin-bottom:10px;color:var(--muted-dark)}
+.ba-panel.after h4{color:var(--gold)}
+.ba-panel p{font-size:15.5px;opacity:.92}
+.sees{margin-top:30px;font-size:17px;opacity:.92;max-width:720px}
+.sees b{color:var(--gold);letter-spacing:2px;font-size:12px;display:block;margin-bottom:6px}
+.reveal{margin-top:20px}
+.reveal summary{cursor:pointer;display:inline-block;background:var(--lime);color:#0b0b0b;font-weight:800;padding:13px 28px;border-radius:999px;list-style:none;font-size:16px}
+.reveal summary::-webkit-details-marker{display:none}
+.reveal summary:hover{opacity:.9}
+.case-video{width:100%;margin-top:26px;border:1px solid #26241f;display:block;background:#000}
+.video-cap{margin-top:10px;font-size:13.5px;color:var(--muted-dark);letter-spacing:.5px}
 .portrait{border:1px solid #33302a;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(120% 90% at 50% 0%,#2a251c 0%,#121212 60%);color:var(--muted-dark);text-align:center;padding:24px}
 .portrait .frame{width:64px;height:64px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--gold)}
 .portrait small{font-size:13px;letter-spacing:1px}
@@ -112,6 +129,7 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
   .block{flex:0 0 80%;scroll-snap-align:start;border-radius:14px}
   .block p{font-size:14.5px}
   .case{padding:38px 0}
+  .ba{grid-template-columns:1fr}
   .visual{padding:22px}
   .tl-row{grid-template-columns:96px 1fr;gap:12px;padding:13px 0;font-size:14.5px}
   .sticky-cta{display:block;position:fixed;bottom:14px;inset-inline:16px;z-index:60;background:var(--lime);color:#0b0b0b;text-align:center;font-weight:900;padding:15px;border-radius:999px;text-decoration:none;font-size:16px;box-shadow:0 8px 28px rgba(0,0,0,.45)}
@@ -128,44 +146,7 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
     <div class="kicker">Portfolio 2026</div>
     <h1 class="ltr">AVI<br>AGIV</h1>
     <div class="role ltr">HEAD OF SOCIAL &amp; CREATIVE</div>
-    <p class="tag">לא מראה מה העליתי. מראה מה חשבתי. <em>Don’t show what you posted. Show what you thought.</em></p>
-  </div>
-</section>
-
-<!-- WHO I AM -->
-<section class="cream">
-  <div class="kicker gold">Who I Am · מי אני</div>
-  <p class="about-lines">
-    <span>איש קריאייטיב וסושיאל שבונה ומוביל — לא רק מנהל.</span>
-    <span>הקמתי מחלקת סושיאל מאפס בסוכנות הדיגיטל ספרוס.</span>
-    <span>מעל 15 שנות הובלת אנשים, לקוחות ומהלכים.</span>
-    <span class="thin">המומחיות שלי היא השלב שבו עוד אין פתרון: לקחת פרויקט, צורך של לקוח וכלים — ולפצח איך להנגיש אותו הכי יצירתי שאפשר, בסושיאל ובעולם הדיגיטל.</span>
-  </p>
-</section>
-
-<!-- NUMBERS -->
-<section>
-  <div class="kicker">By The Numbers · במספרים</div>
-  <h2>הוכחות, לא סיסמאות</h2>
-  <div class="numbers">
-    <div class="num"><b class="ltr">0→1</b><span>מחלקת סושיאל שנבנתה מאפס — ספרוס</span></div>
-    <div class="num gold"><b class="ltr">10–12</b><span>לקוחות שוטפים באחריותי המקצועית</span></div>
-    <div class="num"><b class="ltr">~30</b><span>אנשי צוות בניהולי בשיא — 012</span></div>
-    <div class="num gold"><b class="ltr">15+</b><span>שנות ניסיון בהובלת אנשים וצוותים</span></div>
-  </div>
-</section>
-
-<!-- WHAT I DO -->
-<section class="cream">
-  <div class="kicker gold">What I Do · מה אני מביא לשולחן</div>
-  <h2>שש יכולות, ראש אחד</h2>
-  <div class="caps">
-    <div class="cap"><h3><span class="ltr">CREATIVE LEADERSHIP</span>הובלת קריאייטיב</h3><p>להוביל רעיונות ואנשים — מהפיצוח הראשון ועד שהמהלך חי באוויר.</p></div>
-    <div class="cap"><h3><span class="ltr">SOCIAL STRATEGY</span>אסטרטגיית סושיאל</h3><p>לבנות מהלכים, לא פוסטים. תוכנית שמחברת מותג, קהל ותוכן.</p></div>
-    <div class="cap"><h3><span class="ltr">CLIENT LEADERSHIP</span>הובלת לקוחות</h3><p>פגישות גדולות, הצגת אסטרטגיות והחלטות משותפות מול הלקוח.</p></div>
-    <div class="cap"><h3><span class="ltr">PRODUCTIONS</span>הפקות וימי צילום</h3><p>הפקות מורכבות מקצה לקצה — תסריטים, ימי צילום וניהול בשטח.</p></div>
-    <div class="cap"><h3><span class="ltr">TEAM LEADERSHIP</span>הובלת צוותים</h3><p>גיוס, חניכה והוצאת המיטב מאנשים — ניסיון של שנים, לא תיאוריה.</p></div>
-    <div class="cap"><h3><span class="ltr">BUSINESS THINKING</span>חשיבה עסקית</h3><p>רקע במכירות ופיתוח עסקי — מבין לקוחות, צרכים ותוצאות.</p></div>
+    <p class="tag">לא מראה מה העליתי. מראה מה חשבתי.<span class="tag-en ltr">Don’t show what you posted. Show what you thought.</span></p>
   </div>
 </section>
 
@@ -173,11 +154,25 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
 <section>
   <div class="kicker">Selected Work · פרויקטים נבחרים</div>
   <h2>איך אני חושב, לא רק מה יצא</h2>
-  <p class="lead" style="opacity:.85">4–5 פרויקטים בלבד. כל אחד הוא סיפור: אתגר, רעיון, ביצוע — והתפקיד שלי בתוכו.</p>
+  <p class="lead" style="opacity:.85">כל פרויקט נפתח במה שכולם רואים — ובלחיצה אחת נחשף מה שאני ראיתי.</p>
 
   <article class="case">
     <div class="no ltr">PROJECT 01</div>
     <h3>RISHO <span class="sub ltr">THE ART OF A NEW CITY</span></h3>
+    <p class="bigline">הפסקנו למכור נדל״ן.<br><span class="lime">התחלנו למכור אמנות.</span></p>
+    <div class="ba">
+      <div class="ba-panel">
+        <h4>לפני — מה שכולם עשו</h4>
+        <p>עוד פרויקט נדל״ן: מפרט, מיקום, מחיר והזדמנות. צבעוני, רועש, בדיוק כמו כולם — וחברות רבות ניסו שם סושיאל בדיוק ככה, ונכשלו.</p>
+      </div>
+      <div class="ba-panel after">
+        <h4>אחרי — מה שבנינו</h4>
+        <p>מותג של אמנות, תרבות ולייף סטייל: The Art of a New City. לוגו נקי ויוקרתי, פלטה חמה ונקייה, והאמנות במרכז הבמה — עם שפה אחת שמחזיקה הכול: The Art of Dining · The Art of Working.</p>
+      </div>
+    </div>
+    <p class="sees"><b>מה שכולם רואים</b>מתחם חדש שצריך שיווק וסושיאל. עוד פרויקט נדל״ן לשווק לקהל.</p>
+    <details class="reveal">
+      <summary>מה אני ראיתי ←</summary>
     <div class="blocks">
       <div class="block"><h4 class="ltr">THE CHALLENGE</h4><p>הפרסום לא העביר את היופי, היוקרה והייחודיות של המקום. חברות רבות ניסו לעשות שם סושיאל ונכשלו — כולן עשו את אותו הדבר.</p></div>
       <div class="block"><h4 class="ltr">THE HYPOTHESIS</h4><p>אם נפסיק למכור נדל״ן ונתחיל למכור את החוויה, האמנות והיוקרה של המקום עצמו — הקהל סוף־סוף יראה את מה שאני ראיתי בסיור.</p></div>
@@ -187,21 +182,27 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
     </div>
     <div class="insight"><b class="ltr">KEY INSIGHT</b>אי אפשר לעשות את אותו הדבר ולצפות לתוצאה שונה. כשכולם חוזרים על אותה נוסחה, הפיצוח נמצא במקום שאף אחד לא מסתכל עליו.</div>
     <p class="result"><b>התוצאה:</b> הלקוח התלהב ואימץ מיתוג ושפה חדשים לגמרי — וכל התוכן, הצילומים והסושיאל של RISHO הותאמו מאז לאותה שפה.</p>
+    </details>
     <div class="visual">ויזואלים של RISHO — יוכנסו בהמשך</div>
   </article>
 
-  <article class="case empty">
+  <article class="case">
     <div class="no ltr">PROJECT 02</div>
-    <h3>פרויקט 02 — ייבחר יחד</h3>
-    <div class="blocks">
-      <div class="block"><h4 class="ltr">THE CHALLENGE</h4><p>מה היה הצורך של הלקוח?</p></div>
-      <div class="block"><h4 class="ltr">THE HYPOTHESIS</h4><p>מה ההשערה שלך — מה יקרה אם נעשה את זה אחרת?</p></div>
-      <div class="block"><h4 class="ltr">THE IDEA</h4><p>מה חשבת שאפשר לעשות אחרת?</p></div>
-      <div class="block"><h4 class="ltr">THE EXECUTION</h4><p>איך הרעיון הפך למהלך אמיתי?</p></div>
-      <div class="block"><h4 class="ltr">MY ROLE</h4><p>מה בדיוק הובלת ועשית?</p></div>
-    </div>
-    <div class="insight"><b class="ltr">KEY INSIGHT</b>שורת התובנה של הפרויקט — תיכתב יחד</div>
-    <div class="visual">ויזואל של הפרויקט — יוכנס בהמשך</div>
+    <h3>16:59 <span class="sub ltr">AI MICRO-DRAMA</span></h3>
+    <video class="case-video" src="1659-shot-c.mp4" controls preload="metadata" playsinline></video>
+    <p class="video-cap">מתוך הפתיחה של פרק 1 — השוט הנעול והמאושר של הסדרה</p>
+    <p class="sees"><b>מה שכולם רואים</b>עוד סרטון AI שרץ בפיד. דמויות ממוחשבות, דיאלוג קצר, קליפ וחצי.</p>
+    <details class="reveal">
+      <summary>מה אני ראיתי ←</summary>
+      <div class="blocks">
+        <div class="block"><h4 class="ltr">THE CONCEPT</h4><p>סדרת מיקרו־דרמה ישראלית מקורית: פרקים של דקה, משרד אחד, והמתח של הדקה האחרונה של יום העבודה — 16:59. לא הדגמת כלי, סדרה.</p></div>
+        <div class="block"><h4 class="ltr">THE CRAFT</h4><p>תסריט מקורי ובימוי שוט־אחר־שוט כמו בהפקה אמיתית: פנים עקביים מתמונות רפרנס, סנכרון שפתיים מדויק, קול אחד לכל דמות, אותו משרד בכל שוט, ואף אחד לא משחק למצלמה.</p></div>
+        <div class="block"><h4 class="ltr">MY ROLE</h4><p>יוצר, תסריטאי, במאי ומפיק: מהרעיון והתסריט, דרך בחירת הטייקים ועד הטייק הסופי — כולל להגיד "לא מספיק טוב, עושים שוב".</p></div>
+        <div class="block"><h4 class="ltr">AI IN DAILY WORK</h4><p>אותם כלים משרתים אותי גם בעבודה היומיומית: קריאייטיב, תוכן, עריכה ואסטרטגיה ללקוחות — מהר יותר, בלי לוותר על העין שמחליטה מה טוב.</p></div>
+      </div>
+      <div class="insight"><b class="ltr">KEY INSIGHT</b>הכלי לא עושה את הסדרה — הבימוי כן. AI נותן מצלמה; הוא לא נותן עין.</div>
+      <p class="result"><b>התוצאה:</b> פתיחת הסדרה בהפקה שוט־אחר־שוט, עם שוט סיום נעול ומאושר — והסדרה נבנית פרק־פרק, באותו סטנדרט.</p>
+    </details>
   </article>
 
   <article class="case empty">
@@ -247,14 +248,26 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
   </article>
 </section>
 
-<!-- AI & NEW TOOLS -->
+<!-- WHO I AM -->
+<section class="cream">
+  <div class="kicker gold">Who I Am · מי אני</div>
+  <p class="about-lines">
+    <span>איש קריאייטיב וסושיאל שבונה ומוביל — לא רק מנהל.</span>
+    <span>הקמתי מחלקת סושיאל מאפס בסוכנות הדיגיטל ספרוס.</span>
+    <span>מעל 15 שנות הובלת אנשים, לקוחות ומהלכים.</span>
+    <span class="thin">המומחיות שלי היא השלב שבו עוד אין פתרון: לקחת פרויקט, צורך של לקוח וכלים — ולפצח איך להנגיש אותו הכי יצירתי שאפשר, בסושיאל ובעולם הדיגיטל.</span>
+  </p>
+</section>
+
+<!-- NUMBERS -->
 <section>
-  <div class="kicker">AI &amp; New Tools · עולם חדש</div>
-  <h2>קריאייטיב עם הכלים של מחר</h2>
-  <p class="lead" style="opacity:.85">אני לא מחכה שהעתיד יגיע — אני כבר מייצר איתו.</p>
-  <div class="blocks">
-    <div class="block"><h4 class="ltr">16:59 — AI MICRO-DRAMA</h4><p>סדרת מיקרו־דרמה בהפקת AI: פיתוח קונספט ותסריט, והפקה שוטפת עם כלי וידאו מבוססי AI — דמויות עקביות, סנכרון שפתיים מדויק ובימוי שוט־אחר־שוט, כמו סדרה אמיתית.</p></div>
-    <div class="block"><h4 class="ltr">AI IN DAILY WORK</h4><p>שימוש יומיומי בכלי AI לקריאייטיב, תוכן, עריכה ואסטרטגיה — כדי להוציא מהלכים מהר יותר, בלי לוותר על העין האנושית שמחליטה מה טוב.</p></div>
+  <div class="kicker">By The Numbers · במספרים</div>
+  <h2>הוכחות, לא סיסמאות</h2>
+  <div class="numbers">
+    <div class="num"><b class="ltr">0→1</b><span>מחלקת סושיאל שנבנתה מאפס — ספרוס</span></div>
+    <div class="num gold"><b class="ltr">10–12</b><span>לקוחות שוטפים באחריותי המקצועית</span></div>
+    <div class="num"><b class="ltr">~30</b><span>אנשי צוות מכירות בניהולי בשיא — 012 Smile</span></div>
+    <div class="num gold"><b class="ltr">15+</b><span>שנות ניסיון בהובלת אנשים וצוותים</span></div>
   </div>
 </section>
 
@@ -268,6 +281,20 @@ footer{padding:28px 6vw;background:var(--black);color:var(--muted-dark);font-siz
     <div class="tl-row"><b>2018 — 2021</b><div><strong>הפניקס</strong><span>נציג פיתוח עסקי — עבודה מול עסקים קטנים וגדולים, בעלי עסקים וגורמים פיננסיים</span></div></div>
     <div class="tl-row"><b>2015 — 2018</b><div><strong>ג׳ון ברייס</strong><span>מאמן מכירות שטח — הדרכה, ליווי והכשרה של אנשי מכירות בכל הארץ</span></div></div>
     <div class="tl-row"><b>2009 — 2015</b><div><strong class="ltr">012 Smile</strong><span>מנהל צוות מכירות — ניהול של כ־30 איש, והקמת צוות במוקד מכירות חדש של אורנג׳</span></div></div>
+  </div>
+</section>
+
+<!-- WHAT I DO -->
+<section class="cream">
+  <div class="kicker gold">What I Do · מה אני מביא לשולחן</div>
+  <h2>שש יכולות, ראש אחד</h2>
+  <div class="caps">
+    <div class="cap"><h3><span class="ltr">CREATIVE LEADERSHIP</span>הובלת קריאייטיב</h3><p>להוביל רעיונות ואנשים — מהפיצוח הראשון ועד שהמהלך חי באוויר.</p></div>
+    <div class="cap"><h3><span class="ltr">SOCIAL STRATEGY</span>אסטרטגיית סושיאל</h3><p>לבנות מהלכים, לא פוסטים. תוכנית שמחברת מותג, קהל ותוכן.</p></div>
+    <div class="cap"><h3><span class="ltr">CLIENT LEADERSHIP</span>הובלת לקוחות</h3><p>פגישות גדולות, הצגת אסטרטגיות והחלטות משותפות מול הלקוח.</p></div>
+    <div class="cap"><h3><span class="ltr">PRODUCTIONS</span>הפקות וימי צילום</h3><p>הפקות מורכבות מקצה לקצה — תסריטים, ימי צילום וניהול בשטח.</p></div>
+    <div class="cap"><h3><span class="ltr">TEAM LEADERSHIP</span>הובלת צוותים</h3><p>גיוס, חניכה והוצאת המיטב מאנשים — ניסיון של שנים, לא תיאוריה.</p></div>
+    <div class="cap"><h3><span class="ltr">BUSINESS THINKING</span>חשיבה עסקית</h3><p>רקע במכירות ופיתוח עסקי — מבין לקוחות, צרכים ותוצאות.</p></div>
   </div>
 </section>
 
