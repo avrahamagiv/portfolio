@@ -104,8 +104,7 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
     <div class="logos" role="group" aria-label="לוגו לפני ואחרי"><div style="background:#ece6de"><b>לפני</b><img src="risho-old.png" alt="הלוגו הקודם של RISHO, אותיות צבעוניות"></div><div style="background:#ece6de"><b>אחרי</b><img src="risho-new.png" alt="הלוגו החדש של RISHO בשחור נקי, THE ART OF A NEW CITY"></div></div>
    </div>
    <div class="risho-media">
-    <figure><video src="risho-goat.mp4" class="wide" muted loop playsinline aria-label="קמפיין Art Comes to Life של RISHO, עז יוצאת מיצירת אמנות במסדרון המתחם"></video></figure>
-    <div class="risho-row"><figure><video src="risho-working.mp4" muted loop playsinline aria-label="The Art of Working, דמות בשמלה אדומה יוצאת מיצירה למסדרון RISHO"></video></figure><figure><video src="risho-camel.mp4" muted loop playsinline aria-label="ראש גמל כחול יוצא מיצירת ה־TIME בקמפיין Art Comes to Life"></video></figure></div>
+    <figure><video src="risho-working.mp4" muted loop playsinline aria-label="The Art of Working, דמות בשמלה אדומה יוצאת מיצירה למסדרון RISHO"></video></figure><figure><video src="risho-camel.mp4" muted loop playsinline aria-label="ראש גמל כחול יוצא מיצירת ה־TIME בקמפיין Art Comes to Life"></video></figure><figure class="wide"><video src="risho-goat.mp4" muted loop playsinline aria-label="קמפיין Art Comes to Life של RISHO, עז יוצאת מיצירת אמנות במסדרון המתחם"></video></figure>
    </div>
   </div>
  </div>
@@ -266,5 +265,6 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
 <style>#colmobil .clips{direction:rtl}</style>
 <style>#risho .body{display:block}.risho-top{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,80px);align-items:start}.risho-media{margin-top:30px;display:grid;gap:14px}.risho-media figure{margin:0}.risho-media video{width:100%;object-fit:cover;display:block;background:#000}.risho-media video.wide{aspect-ratio:16/9}.risho-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.risho-row video{aspect-ratio:4/5}@media(max-width:760px){.risho-top{grid-template-columns:1fr}}</style>
 <style>.logos{display:grid;grid-template-columns:.62fr 1fr;color:#252522}.logos div{display:grid;place-items:center;padding:12%;position:relative}.logos b{position:absolute;top:12px;inset-inline-start:14px;font-size:15px}.logos img{max-width:100%;display:block}</style>
+<style>#risho .risho-media{display:flex;gap:14px}#risho .risho-media figure{flex:.8;display:flex}#risho .risho-media figure.wide{flex:1.78}#risho .risho-media video{aspect-ratio:auto;height:100%}@media(max-width:760px){#risho .risho-media{display:grid;grid-template-columns:1fr 1fr}#risho .risho-media figure.wide{grid-column:1/-1;grid-row:1}#risho .risho-media video{aspect-ratio:4/5;height:auto}#risho .risho-media figure.wide video{aspect-ratio:16/9}}</style>
 </body>
 </html>
