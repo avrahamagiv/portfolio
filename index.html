@@ -309,7 +309,7 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
 </style>
 <style>
 /* mobile peek: clean lime slide, no chopped text */
-@media(max-width:760px){.flip.peek .me>*{opacity:0}}
+@media(max-width:760px){.flip.peek:not(.drag):not([aria-pressed="true"]) .me>*{opacity:0}}
 </style>
 </body>
 </html>
