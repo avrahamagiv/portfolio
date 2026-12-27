@@ -155,7 +155,7 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
 
 <section id="ofer" class="p" style="--bg:#0d0e10;--fg:#f1efe9;--card:#1d1f22">
  <div class="in">
-  <div class="head"><h2>OF/WHITE · Ofer Investments</h2><span>שפת סושיאל וקריאייטיב, התחדשות עירונית</span></div>
+  <div class="head"><h2>Ofer Investments</h2><span>OF/WHITE · שפת סושיאל וקריאייטיב, התחדשות עירונית</span></div>
   <button class="flip" aria-pressed="false"><span class="seen"><small>מה כולם ראו</small><span class="big">בטון, היתרים,<br>פינוי-בינוי.</span></span><span class="me"><small>מה אני ראיתי</small><span class="big">הגיע הזמן לחידוש.</span></span><span class="tab">ומה אני ראיתי? ›</span></button>
   <div class="body">
    <div class="ofer-top">
@@ -316,6 +316,14 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
 /* capabilities on black, lime rules */
 .caps{background:var(--ink);color:var(--paper);padding-top:clamp(48px,7vw,90px);margin-top:clamp(40px,6vw,80px)}
 .caps .cap,.caps .aistrip{border-top-color:var(--lime)}
+</style>
+<style>
+/* project headers on mobile: name dominant, descriptor quiet */
+@media(max-width:760px){
+.p .head{flex-direction:column;align-items:stretch;gap:7px;margin-bottom:18px}
+.p .head h2{font-size:42px;text-align:left;line-height:1.02}
+.p .head span{font-size:15.5px;font-weight:500;text-align:right;line-height:1.35;opacity:.72}
+}
 </style>
 </body>
 </html>
