@@ -124,7 +124,7 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
 <div><b>אסטרטגיה מול לקוח</b><span>אני מציג ומוביל את הפגישות</span></div>
 <div><b>צוות</b><span>גייסתי, בניתי ומוביל - 3 אנשים כולל אותי</span></div>
 </div></div>
-    <div class="dept-poster"><span class="dp-small">כשהגעתי, הסושיאל של הסוכנות היה</span><span class="dp-zero">0</span><span class="dp-line">היום המחלקה מלווה <b>8-10 לקוחות קבועים</b></span></div>
+    <div class="dept-poster"><span class="dp-small">כשהגעתי, הסושיאל של הסוכנות היה</span><span class="dp-zero" id="deptZero">0</span><span class="dp-line">היום המחלקה מלווה <b>8-10 לקוחות קבועים</b></span></div>
    </div>
    
 </section>
@@ -397,5 +397,31 @@ figcaption{font-size:15px;margin-top:8px;opacity:.85}
 <style>
 #dept .dept-strip{grid-template-columns:1fr;gap:14px;margin-top:30px}
 </style>
+<script>
+(function(){
+  var el = document.getElementById('deptZero');
+  if(!el) return;
+  var done = false;
+  function run(){
+    if(done) return; done = true;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent = '10'; return; }
+    var t0 = null, dur = 1400;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(eased * 10);
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(en){
+      if(en[0].isIntersecting){ run(); io.disconnect(); }
+    }, {threshold: 0.4});
+    io.observe(el);
+  } else { run(); }
+})();
+</script>
 </body>
 </html>
